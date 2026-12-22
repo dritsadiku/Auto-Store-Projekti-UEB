@@ -1,19 +1,18 @@
-import { useState } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Categories from './components/Categories';
+import Products from './components/Products';
 import SpecialOffer from './components/SpecialOffer';
 import Footer from './components/Footer';
 import './App.css';
 
 function App() {
-    const [search, setSearch] = useState("");
-
     return (
         <>
-            <Header search={search} setSearch={setSearch} />
+            <Header />
             <Hero />
-            <Categories search={search} />
+            <Categories search="" />
+            <Products />
             <SpecialOffer />
             <Footer />
         </>

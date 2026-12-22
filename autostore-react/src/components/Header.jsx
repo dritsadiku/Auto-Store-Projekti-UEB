@@ -1,4 +1,6 @@
-function Header({ search, setSearch }) {
+import Cart from './Cart';
+
+function Header() {
     return (
         <header className="header" id="home">
             <a href="#home" className="logo">
@@ -7,20 +9,13 @@ function Header({ search, setSearch }) {
 
             <nav className="navbar">
                 <a href="#home">Home</a>
-                <a href="#categories">Products</a>
+                <a href="#products">Products</a>
                 <a href="#categories">Categories</a>
                 <a href="#about">About Us</a>
                 <a href="#contact">Contact</a>
             </nav>
 
-            <div className="search-box">
-                <input
-                    type="text"
-                    placeholder="Search categories..."
-                    value={search}
-                    onChange={(event) => setSearch(event.target.value)}
-                />
-            </div>
+            <Cart />
         </header>
     );
 }

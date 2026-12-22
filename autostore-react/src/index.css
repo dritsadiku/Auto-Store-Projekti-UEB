@@ -22,3 +22,12 @@ body {
     margin: 0;
     text-align: left;
 }
+:root {
+    --primary: #e63936;
+    --primary-hover: #b91f25;
+    --background: #101114;
+    --card-bg: #15161b;
+    --border: #30323b;
+    --text: #ffffff;
+    --text-muted: #aaa;
+}
