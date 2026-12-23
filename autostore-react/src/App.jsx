@@ -4,6 +4,7 @@ import Categories from './components/Categories';
 import Products from './components/Products';
 import SpecialOffer from './components/SpecialOffer';
 import Footer from './components/Footer';
+import About from './components/About';
 import './App.css';
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
             <Categories search="" />
             <Products />
             <SpecialOffer />
+            <About />
             <Footer />
         </>
     );

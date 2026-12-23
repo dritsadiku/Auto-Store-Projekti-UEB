@@ -1,0 +1,75 @@
+import './About.css';
+
+function About() {
+    return (
+        <section className="about-section" id="about">
+            <div className="about-heading">
+                <p>GET TO KNOW US</p>
+                <h2>ABOUT <span>AUTOSTORE</span></h2>
+            </div>
+
+            <div className="about-content">
+                <div className="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1000"
+                        alt="Premium sports car"
+                    />
+                </div>
+
+                <div className="about-text">
+                    <h3>Driven by Passion</h3>
+
+                    <p>
+                        AutoStore is your destination for automotive
+                        accessories, car care products and vehicle parts.
+                        We bring everything you need for your car
+                        together in one place.
+                    </p>
+
+                    <p>
+                        Our goal is to make finding quality automotive
+                        products simple and enjoyable.
+                    </p>
+
+                    <a href="#products" className="about-btn">
+                        EXPLORE PRODUCTS →
+                    </a>
+                </div>
+            </div>
+
+            <div className="about-values">
+                <div className="about-value">
+                    <span>01</span>
+                    <h3>Quality Products</h3>
+                    <p>Discover carefully selected automotive products.</p>
+                </div>
+
+                <div className="about-value">
+                    <span>02</span>
+                    <h3>Wide Selection</h3>
+                    <p>Explore accessories, parts and car care essentials.</p>
+                </div>
+
+                <div className="about-value">
+                    <span>03</span>
+                    <h3>Customer Focus</h3>
+                    <p>Find the right products for your vehicle.</p>
+                </div>
+            </div>
+            <div className="about-team">
+                <p>PROJECT TEAM</p>
+                <h3>Designed by</h3>
+
+                <div className="team-names">
+                    <span>Drit</span>
+                    <span>Edi</span>
+                    <span>Drilon</span>
+                    <span>Anea</span>
+                    <span>Asja</span>
+                </div>
+            </div>
+        </section>
+    );
+}
+
+export default About;
