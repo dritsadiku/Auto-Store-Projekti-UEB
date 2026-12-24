@@ -431,6 +431,47 @@ select {
 
 
 
+.contact-section {
+    padding: 70px 8%;
+    scroll-margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    color: #bbb;
+    font-size: 15px;
+}
+
+.contact-section h2 {
+    color: white;
+    font-family: 'Barlow Condensed', Arial, sans-serif;
+    font-size: clamp(38px, 5vw, 64px);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.contact-section h2 span,
+.contact-section a:hover,
+.contact-section a:focus-visible {
+    color: #e63936;
+}
+
+.contact-section address {
+    display: grid;
+    gap: 14px;
+    font-style: normal;
+    border-left: 3px solid #e63936;
+    padding-left: 22px;
+}
+
+.contact-section a {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
 .footer {
     background: #15161b;
     padding: 65px 8% 20px;
@@ -439,21 +480,17 @@ select {
 
 .footer-container {
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr;
+    grid-template-columns: 1fr auto;
     gap: 35px;
     padding-bottom: 45px;
 }
 
-.footer-about p,
-.footer-contact p {
+.footer-about p {
+    max-width: 280px;
     color: #aaa;
     font-size: 13px;
     line-height: 1.8;
     margin-top: 12px;
-}
-
-.footer-about p {
-    max-width: 280px;
 }
 
 .footer-container h3 {
@@ -465,9 +502,15 @@ select {
 
 .footer-links {
     display: flex;
-    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: flex-start;
     align-items: flex-start;
     gap: 13px;
+}
+
+.footer-links h3 {
+    width: 100%;
+    margin-bottom: 0;
 }
 
 .footer-links a {
@@ -559,15 +602,19 @@ select {
         padding: 45px 5% 20px;
     }
 
+    .contact-section {
+        padding: 45px 5%;
+        scroll-margin-top: 160px;
+    }
+
     .footer-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr;
     }
 }
 
 
 @media (max-width: 550px) {
-    .category-container,
-    .footer-container {
+    .category-container {
         grid-template-columns: 1fr;
     }
 

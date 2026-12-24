@@ -2,7 +2,7 @@ function Footer() {
     return (
         <footer className="footer">
             <div className="footer-container">
-                <div className="footer-about" id="about">
+                <div className="footer-about">
                     <a href="#home" className="logo">
                         AUTO <span>STORE.</span>
                     </a>
@@ -21,14 +21,6 @@ function Footer() {
                     <a href="#categories">Categories</a>
                     <a href="#about">About Us</a>
                     <a href="#contact">Contact</a>
-                </div>
-
-                <div className="footer-contact" id="contact">
-                    <h3>CONTACT US</h3>
-
-                    <p>Email: info@autostore.com</p>
-                    <p>Phone: +383 44 123 456</p>
-                    <p>Location: Prishtina, Kosovo</p>
                 </div>
             </div>
 

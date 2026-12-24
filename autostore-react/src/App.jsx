@@ -5,6 +5,7 @@ import Products from './components/Products';
 import SpecialOffer from './components/SpecialOffer';
 import Footer from './components/Footer';
 import About from './components/About';
+import Contact from './components/Contact';
 import './App.css';
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
             <Products />
             <SpecialOffer />
             <About />
+            <Contact />
             <Footer />
         </>
     );
