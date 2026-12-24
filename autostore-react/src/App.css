@@ -176,6 +176,7 @@ select {
 
 
 .hero-btn,
+.contact-btn,
 .offer-btn {
     display: inline-block;
     padding: 14px 28px;
@@ -193,6 +194,7 @@ select {
 }
 
 .hero-btn:hover,
+.contact-btn:hover,
 .offer-btn:hover {
     color: white;
     transform: translateY(-3px);
@@ -458,6 +460,8 @@ select {
 }
 
 .contact-section address {
+    margin-top: 30px;
+    justify-items: start;
     display: grid;
     gap: 14px;
     font-style: normal;
@@ -470,6 +474,77 @@ select {
     font-weight: 600;
     text-decoration: none;
     transition: color 0.3s ease;
+}
+
+.contact-form {
+    flex: 1 1 440px;
+    padding: clamp(18px, 3vw, 34px);
+    background: #15161b;
+    border: 1px solid #30323b;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.contact-form label {
+    display: grid;
+    gap: 8px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-form h3,
+.contact-form label:last-of-type,
+.contact-form button,
+.contact-form p {
+    grid-column: 1 / -1;
+}
+
+.contact-form h3 {
+    font: 700 28px 'Barlow Condensed', Arial, sans-serif;
+    color: white;
+    border-bottom: 1px solid #30323b;
+    padding-bottom: 16px;
+}
+
+.contact-success {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1100;
+    width: max-content;
+    max-width: 90%;
+    padding: 15px 22px;
+    background: #202127;
+    color: white;
+    border-left: 4px solid #e63936;
+    border-radius: 7px;
+    box-shadow: 0 6px 24px #0008;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #41434d;
+    border-radius: 7px;
+    background: #101114;
+    color: white;
+    font: 400 16px/1.5 'Inter', Arial, sans-serif;
+    resize: vertical;
+}
+
+.contact-btn {
+    justify-self: start;
+    border: none;
+    cursor: pointer;
 }
 
 .footer {
@@ -557,6 +632,11 @@ select {
 
 
 @media (max-width: 768px) {
+    .contact-form {
+        flex-basis: 100%;
+        max-width: none;
+    }
+
     .header {
         flex-wrap: wrap;
         justify-content: center;
@@ -614,6 +694,10 @@ select {
 
 
 @media (max-width: 550px) {
+    .contact-form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
     .category-container {
         grid-template-columns: 1fr;
     }
@@ -642,6 +726,7 @@ select {
 
 a:focus-visible,
 button:focus-visible,
+textarea:focus-visible,
 input:focus-visible {
     outline: 2px solid #ff7774;
     outline-offset: 4px;
