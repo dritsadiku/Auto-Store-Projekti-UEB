@@ -1,16 +1,9 @@
-# React + Vite
+AutoStore
+AutoStore është një dyqan online për aksesorë, pjesë dhe produkte për mirëmbajtjen e veturave. Projektin e zhvilluam me React dhe Vite, ndërsa për dizajnin përdorëm CSS dhe Bootstrap.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Si funksionon?
+Në faqen kryesore shfaqen kategoritë dhe disa produkte të përzgjedhura. Përmes butonit Shop More, përdoruesi mund ta hapë katalogun e plotë dhe t’i filtrojë produktet sipas kategorisë.
+Me butonin Add to Cart, përdoruesi shton produkte në shportë. Nëse e shton të njëjtin produkt përsëri, sasia rritet automatikisht. Shporta ruhet përmes localStorage, në mënyrë që produktet të mbeten në shportë edhe pas rifreskimit të faqes.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Menaxhimi në GitHub
+Punën e ndamë sipas pjesëve të faqes, si kategoritë, produktet dhe seksioni About. Për secilën pjesë punuam në degë të veçanta (branches). Ndryshimet i regjistruam me commits dhe i bashkuam në degën kryesore main përmes pull requests.
