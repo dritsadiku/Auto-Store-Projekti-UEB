@@ -9,8 +9,8 @@ function Header() {
 
             <nav className="navbar">
                 <a href="#home">Home</a>
-                <a href="#products">Products</a>
                 <a href="#categories">Categories</a>
+                <a href="#products">Products</a>
                 <a href="#about">About Us</a>
                 <a href="#contact">Contact</a>
             </nav>

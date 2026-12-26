@@ -54,21 +54,21 @@ function About() {
 
             <div className="about-values">
                 <div className="about-value">
-                    <div className="value-icon">✦</div>
+                   
                     <span>01</span>
                     <h3>Quality Products</h3>
                     <p>Discover carefully selected automotive products.</p>
                 </div>
 
                 <div className="about-value">
-                    <div className="value-icon">◈</div>
+                    
                     <span>02</span>
                     <h3>Wide Selection</h3>
                     <p>Explore accessories, parts and car care essentials.</p>
                 </div>
 
                 <div className="about-value">
-                    <div className="value-icon">✓</div>
+                   
                     <span>03</span>
                     <h3>Customer Focus</h3>
                     <p>Find the right products for your vehicle.</p>

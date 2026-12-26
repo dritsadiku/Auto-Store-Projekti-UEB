@@ -210,27 +210,6 @@
 }
 
 
-.value-icon {
-    width: 45px;
-    height: 45px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: rgba(230, 57, 54, 0.12);
-    color: #e63936;
-    border: 1px solid rgba(230, 57, 54, 0.3);
-    border-radius: 10px;
-    font-size: 23px;
-    margin-bottom: 18px;
-    transition: 0.3s ease;
-}
-
-.about-value:hover .value-icon {
-    background: #e63936;
-    color: white;
-    transform: rotate(8deg) scale(1.1);
-}
-
 .about-value {
     position: relative;
     overflow: hidden;

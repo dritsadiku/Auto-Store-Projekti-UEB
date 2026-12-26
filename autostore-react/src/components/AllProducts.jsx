@@ -18,29 +18,49 @@ function AllProducts() {
             );
 
     return (
-        <section className="products">
-            <div className="all-products-tools">
-                <div className="back-home">
-                    <a href="./">← BACK TO HOME</a>
+        <section className="products container-fluid">
+
+            {/* Back Home and Cart */}
+            <div className="all-products-tools d-flex
+                            justify-content-between align-items-center">
+
+                <div className="back-home m-0 text-start">
+                    <a
+                        href="./"
+                        className="d-inline-block fw-bold text-decoration-none"
+                    >
+                        ← BACK TO HOME
+                    </a>
                 </div>
 
                 <Cart />
             </div>
 
-            <div className="section-heading">
-                <p>OUR COLLECTION</p>
+            
+            <div className="section-heading text-center">
 
-                <h2>
+                <p className="fw-bold">
+                    OUR COLLECTION
+                </p>
+
+                <h2 className="lh-1">
                     ALL <span>PRODUCTS</span>
                 </h2>
 
                 <span>
                     Explore all products for your car.
                 </span>
+
             </div>
 
-            <div className="category-filter">
-                <label htmlFor="categoryFilter">
+           
+            <div className="category-filter d-flex
+                            justify-content-center align-items-center">
+
+                <label
+                    htmlFor="categoryFilter"
+                    className="fw-semibold"
+                >
                     Choose a category
                 </label>
 
@@ -62,16 +82,23 @@ function AllProducts() {
                         </option>
                     ))}
                 </select>
+
             </div>
 
-            <div className="product-container">
+            
+            <div className="row all-products-grid">
+
                 {filteredProducts.map((product) => (
-                    <ProductCard
+                    <div
+                        className="col-12 product-column d-flex"
                         key={product.name}
-                        product={product}
-                    />
+                    >
+                        <ProductCard product={product} />
+                    </div>
                 ))}
+
             </div>
+
         </section>
     );
 }
