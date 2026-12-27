@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import products from '../products';
 import ProductCard from './ProductCard';
-import Cart from './Cart';
 
 function AllProducts() {
     const [selectedCategory, setSelectedCategory] = useState("All");
@@ -18,25 +17,7 @@ function AllProducts() {
             );
 
     return (
-        <section className="products container-fluid">
-
-            {/* Back Home and Cart */}
-            <div className="all-products-tools d-flex
-                            justify-content-between align-items-center">
-
-                <div className="back-home m-0 text-start">
-                    <a
-                        href="./"
-                        className="d-inline-block fw-bold text-decoration-none"
-                    >
-                        ← BACK TO HOME
-                    </a>
-                </div>
-
-                <Cart />
-            </div>
-
-            
+        <main className="products container-fluid">
             <div className="section-heading text-center">
 
                 <p className="fw-bold">
@@ -99,7 +80,7 @@ function AllProducts() {
 
             </div>
 
-        </section>
+        </main>
     );
 }
 

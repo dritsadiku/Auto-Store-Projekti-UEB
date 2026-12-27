@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import CategoryCard from './CategoryCard';
 
 const categories = [
@@ -20,45 +19,48 @@ const categories = [
     }
 ];
 
-function Categories({ search }) {
-    const [selected, setSelected] = useState("");
+function Categories({ search = "" }) {
 
     const filteredCategories = categories.filter((category) =>
-        category.name.toLowerCase().includes(search.toLowerCase().trim())
+        category.name.toLowerCase().includes(
+            search.toLowerCase().trim()
+        )
     );
 
     return (
         <section className="categories" id="categories">
+
             <div className="section-heading">
+
                 <p>EXPLORE OUR COLLECTION</p>
 
                 <h2>
                     SHOP BY <span>CATEGORY</span>
                 </h2>
 
-                <span>Everything your car needs, all in one place.</span>
+                <span>
+                    Everything your car needs, all in one place.
+                </span>
+
             </div>
 
             <div className="category-container">
+
                 {filteredCategories.map((category) => (
                     <CategoryCard
                         key={category.name}
                         category={category}
-                        selected={selected === category.name}
-                        onSelect={setSelected}
                     />
                 ))}
+
             </div>
 
             {filteredCategories.length === 0 && (
-                <p className="search-message">No categories found!</p>
-            )}
-
-            {selected && (
                 <p className="search-message">
-                    You selected: {selected}
+                    No categories found!
                 </p>
             )}
+
         </section>
     );
 }
