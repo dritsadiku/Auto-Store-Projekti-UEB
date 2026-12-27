@@ -7,3 +7,6 @@ Me butonin Add to Cart, përdoruesi shton produkte në shportë. Nëse e shton t
 
 Menaxhimi në GitHub
 Punën e ndamë sipas pjesëve të faqes, si kategoritë, produktet dhe seksioni About. Për secilën pjesë punuam në degë të veçanta (branches). Ndryshimet i regjistruam me commits dhe i bashkuam në degën kryesore main përmes pull requests.
+
+Zhvilluesit:
+Anea Suliqi, Asja Berisha, Drilon Krivaqa, Drit Sadiku, Edi Jashari.
