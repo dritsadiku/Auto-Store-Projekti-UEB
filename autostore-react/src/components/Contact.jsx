@@ -3,7 +3,7 @@ import { useState } from 'react';
 const contactEmail = 'info@autostore.com';
 
 function Contact() {
-    const [showSuccess, setShowSuccess] = useState(false);
+    const [showNotice, setShowNotice] = useState(false);
 
     function checkMessage(event) {
         const field = event.target;
@@ -13,10 +13,9 @@ function Contact() {
     function sendMessage(event) {
         event.preventDefault();
 
-        // Class demo only. No email is sent.
         event.currentTarget.reset();
-        setShowSuccess(true);
-        setTimeout(() => setShowSuccess(false), 3000);
+        setShowNotice(true);
+        setTimeout(() => setShowNotice(false), 3000);
     }
 
     return (
@@ -45,12 +44,13 @@ function Contact() {
                     Message
                     <textarea name="message" rows="5" onChange={checkMessage} placeholder="How can we help?" maxLength={2000} required />
                 </label>
-                <button className="contact-btn" type="submit" disabled={showSuccess}>
+                <p>Demo form only. No email will be sent.</p>
+                <button className="contact-btn" type="submit" disabled={showNotice}>
                     SEND MESSAGE →
                 </button>
             </form>
-            {showSuccess && (
-                <p className="contact-success" role="status">✓ Email sent successfully!</p>
+            {showNotice && (
+                <p className="contact-success" role="status">Demo complete. No email was sent.</p>
             )}
         </section>
     );

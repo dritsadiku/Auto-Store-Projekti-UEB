@@ -1,9 +1,11 @@
-function Footer() {
+function Footer({ productsPage = false }) {
+    const home = productsPage ? "./#home" : "#home";
+
     return (
         <footer className="footer">
             <div className="footer-container">
                 <div className="footer-about">
-                    <a href="#home" className="logo">
+                    <a href={home} className="logo">
                         AUTO <span>STORE.</span>
                     </a>
 
@@ -16,11 +18,11 @@ function Footer() {
                 <div className="footer-links">
                     <h3>QUICK LINKS</h3>
 
-                    <a href="#home">Home</a>
-                    <a href="#products">Products</a>
-                    <a href="#categories">Categories</a>
-                    <a href="#about">About Us</a>
-                    <a href="#contact">Contact</a>
+                    <a href={home}>Home</a>
+                    <a href={productsPage ? "./categories.html" : "#categories"}>Categories</a>
+                    <a href={productsPage ? "./all-products.html" : "#products"}>Products</a>
+                    <a href={productsPage ? "./#about" : "#about"}>About Us</a>
+                    <a href={productsPage ? "./#contact" : "#contact"}>Contact</a>
                 </div>
             </div>
 
